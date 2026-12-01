@@ -11,7 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ---
 
 Table of Contents
-- [[4.9.2]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v492---20261122) - 2026.11.22 (Latest)
+- [[4.9.3]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v493---20261201) - 2026.12.01 (Latest)
+- [[4.9.2]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v492---20261122) - 2026.11.22
 - [[4.9.1]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v491---20261115) - 2026.11.15
 - [[4.9.0]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v490---20261107) - 2026.11.07
 - [[4.8.9]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v489---20261102) - 2026.11.02
@@ -104,6 +105,186 @@ Table of Contents
 - [[4.0.2]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v402---20250317) - 2025.03.17
 - [[4.0.1]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v401---20250310) - 2025.03.10
 - [[4.0.0]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v400---20250226) - 2025.02.26 (Initial 1.20.1 Release)
+
+---
+
+# 🎮🔥 [AOF-v4.9.3] - 2026.12.01
+
+**Forge version: 47.4.29**
+
+---
+
+## 📌 HIGHLIGHT
+
+**Environmental Tech Suite & Worldgen Stability Update** — the headline is the arrival of the **full Environmental Tech suite** from ValkyrieofNight. The original **Environmental Tech** mods are now officially updated for **1.20+**, so the whole suite joins the pack and cleanly **replaces the older Void Miners** mod. This release also brings **1 recipe fix**, **1 shader update**, **41 mod refreshes**, and **2 removals** — including **Bye?Pregen!**, pulled to fix server startup hangs and world-generation conflicts. **Forge stays on 47.4.29** this time.
+
+---
+
+## ⚡ What's New
+
+- **Full Environmental Tech suite (5 mods)** — Environmental Tech, Environmental Energy, Environmental Materials, Environmental Core, and ValkyrieLib. 🌍
+- **Void Miners replaced** — the original Environmental Tech Void Miners take over from the standalone Void Miners mod.
+- **1 recipe fix** — several broken recipes repaired.
+- **1 shader updated** — E-LITE shaders (MakeUp edit).
+- **41 mods updated** — tech, storage, colonies, RFTools/Thermal/Sophisticated suites and content mods.
+- **2 mods removed** — Bye?Pregen! (server startup hangs) and Void Miners (replaced by Environmental Tech).
+- **Forge 47.4.29** — unchanged, no Forge upgrade this release.
+
+---
+
+## 🔧 Fixed
+
+- **Fixed broken recipes** — repaired several broken recipes across the pack.
+
+---
+
+## ➕ Added
+
+### 🌍 Featured: The Environmental Tech Suite
+
+The heart of this update — **ValkyrieofNight's Environmental Tech** is now officially updated for **1.20+**, so we've brought in the whole suite. It's a full multiblock tech experience built around **Void Miners, Lightning Rods, Solar Arrays, and Nanobot Beacons**, and it cleanly replaces the older Void Miners mod.
+
+- ⚙️ **Environmental Tech** — the core tech mod: multiblock machines including **Void Miners, Lightning Rods, Solar Arrays, and Nanobot Beacons**.
+- ⚡ **Environmental Energy** — various passive generators for the Environmental suite, such as **Solar Panels and Lightning Rods**.
+- 🧱 **Environmental Materials** — decorative and building blocks for the suite (e.g. **Alabaster, Basalt, Marble**).
+- 🧩 **Environmental Core** — the core framework that powers the Environmental suite.
+- 📚 **ValkyrieLib** — the shared code library required by ValkyrieofNight's and Valoryks' mods.
+
+### Added Mods (5)
+
+- Environmental Tech
+- Environmental Energy
+- Environmental Materials
+- Environmental Core
+- ValkyrieLib
+
+---
+
+## 🔄 Changed
+
+### Updated Shaders
+
+| Shader | Status |
+|---|---|
+| E-LITE shaders (MakeUp edit) | 🔄 Updated |
+
+### Updated Mods
+
+<details>
+<summary><strong>Click to expand the list (41 mods)</strong></summary>
+
+- Applied Flux
+- Artifacts
+- AsyncParticles
+- AzureLib
+- Brutal Bosses - Custom Bosses
+- CC: Tweaked
+- Croptopia Delight
+- Doggy Talents Next
+- Electroblob's Wizardry Redux
+- Enigmatic Delicacy
+- EvilCraft
+- FancyMenu
+- Fancy Toasts | Better Advancements
+- Fragmentum 🧩
+- Furia Memory
+- GeckoLib
+- Goety - The Dark Arts
+- GTBC's SpellLib/API
+- Integrated Seven Seas
+- Integrated API
+- Integrated Patches
+- Kotlin for Forge
+- Lootr Liaison
+- McJtyLib
+- MineColonies
+- ModernFix
+- Oh The Biomes We've Gone
+- Optimized Block Entities [OBE]
+- PackagedExCrafting
+- RFTools Builder
+- RFTools Control
+- RFTools Power
+- RFTools Storage
+- RFTools Utility
+- Sophisticated Backpacks
+- Sophisticated Core
+- Sophisticated Storage
+- Sophisticated Storage Create Integration
+- Thermal Parallel Factories
+- Thermal Unlimited
+- XNet
+
+</details>
+
+---
+
+## ➖ Removed
+
+### Removed Mods
+- **Bye?Pregen!** — removed to fix **server startup hangs** and prevent conflicts with other world-generation and chunk optimization mods.
+- **Void Miners** — replaced by the original **Environmental Tech** mod.
+
+---
+
+## 📊 Impact Summary
+
+| Category | v4.9.2 (previous) | v4.9.3 (new) | Changes |
+|---|---|---|---|
+| New Mods | 0 | **5** | ➕🔥🔥 |
+| Mods Updated | 41 | **41** | 🔄🔥🔥🔥 |
+| Shaders Updated | 3 | **1** | 🎨 |
+| Mods Removed | 2 | **2** | 🗑️ Replaced |
+| Critical Fixes | 3 | **1** | 🛠️ 1 |
+| Forge Version | 47.4.29 | **47.4.29** | ✅ Stable |
+| Overall Impact | Player Shop Automation & Forge Upgrade | **Environmental Tech Suite & Worldgen Stability** | Major Content + Stability |
+
+> **Net result:** a major content release — the **full Environmental Tech suite (5 mods)** joins the pack and replaces Void Miners — bundled with a **recipe fix**, **1 shader update**, **41 mod refreshes**, and **2 removals** (Bye?Pregen! for server stability + Void Miners replaced). Forge stays at **47.4.29**.
+
+---
+
+## ⚠️ Upgrade Notes
+
+### Before Updating
+1. **Backup your world** — always make a safety copy before updating.
+2. **Backup your economy data** — save the `Age of Fate\kubejs\AOFEconomy` (.json files).
+3. **Backup your reputation data** — save the `Age of Fate\kubejs\AOFReputation` (.json files).
+
+### After Updating
+1. **Verify economy** — make sure the `AOFEconomy` values loaded correctly.
+2. **Verify reputation** — make sure the `AOFReputation` values loaded correctly.
+3. **Void Miners → Environmental Tech** — existing Void Miner setups are replaced by the Environmental Tech machines; rebuild your miners with the new multiblock Void Miners.
+4. **Bye?Pregen! removed** — this fixes server startup hangs and world-gen conflicts; no player action needed.
+5. **Environmental suite** — ValkyrieLib is required by the Environmental mods; make sure it loads with the rest of the suite.
+6. **Forge version** — remains at **47.4.29**, no change needed on the launcher.
+7. **Verify scripts/configs** — ensure KubeJS scripts and custom configs load correctly on startup.
+
+---
+
+## 🏆 Special Notes
+
+> This update is **recommended** — a major content release that brings the **full Environmental Tech suite** (5 mods, replacing Void Miners), ships a **recipe fix**, refreshes **1 shader** and **41 mods**, and removes **2 mods** for stability. All of it is available in **All updates**. Economy and reputation backups are required as always.
+
+**Update Priority: 🟠 MEDIUM–HIGH**
+
+- **Environmental Tech suite** → deep multiblock tech progression (Void Miners, Lightning Rods, Solar Arrays, Nanobot Beacons).
+- **Void Miners replaced** → the original Environmental Tech Void Miners take over.
+- **Bye?Pregen! removal** → smoother server startups and fewer world-gen conflicts.
+- **Forge 47.4.29** → unchanged, verify your launcher is on the same build.
+- Economy/reputation backups required as always.
+
+---
+
+## 🔗 Links
+
+- **GitHub:** `github.com/DexxKnight1/Age-of-Fate`
+- **Changelog:** `github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md`
+- **CurseForge:** `legacy.curseforge.com/minecraft/modpacks/age-of-fate/files`
+- **Discord:** `discord.gg/JMqZhxk7gA`
+
+---
+
+*Age of Fate — Master Your Fate.* 🎮🔥
 
 ---
 
