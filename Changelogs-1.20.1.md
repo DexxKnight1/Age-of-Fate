@@ -11,7 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ---
 
 Table of Contents
-- [[4.9.3]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v493---20261201) - 2026.12.01 (Latest)
+- [[4.9.4]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v494---20261210) - 2026.12.10 (Latest)
+- [[4.9.3]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v493---20261201) - 2026.12.01
 - [[4.9.2]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v492---20261122) - 2026.11.22
 - [[4.9.1]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v491---20261115) - 2026.11.15
 - [[4.9.0]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v490---20261107) - 2026.11.07
@@ -105,6 +106,222 @@ Table of Contents
 - [[4.0.2]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v402---20250317) - 2025.03.17
 - [[4.0.1]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v401---20250310) - 2025.03.10
 - [[4.0.0]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v400---20250226) - 2025.02.26 (Initial 1.20.1 Release)
+
+---
+
+# 🎮🔥 [AOF-v4.9.4] - 2026.12.10
+
+**Forge version: 47.4.29**
+
+---
+
+## 📌 HIGHLIGHT
+
+**Performance, Ambience & Recipe Harmony Update** — a big quality-of-life release built around three themes: **raw performance**, **atmospheric immersion**, and **recipe harmony**. This update adds **12 new mods** — performance wins (**Log Begone**, **FastChunkGen**, **Sodium Leaf Culling**, **Cerulean**), the **Dynamic Surroundings (Expanded)** ambience duo, the **Pylons** utility pair, and the full **Polymorph+ family** (4 addons) that ends recipe conflicts for good. It also ships **2 shader updates**, **49 mod refreshes**, and **4 replacements**. **Forge stays on 47.4.29**.
+
+---
+
+## ⚡ What's New
+
+- **12 new mods** — performance, ambience, utility, and recipe-conflict resolution. 🚀
+- **Performance stack** — Log Begone (log spam), FastChunkGen (chunk generation), Sodium Leaf Culling (leaf rendering), Cerulean (server-side optimizations).
+- **Ambience duo** — Dynamic Surroundings (Expanded) + its Mixins fix.
+- **Pylons utility** — Pylons and its Tinkers' Construct compat addon.
+- **Polymorph+ family (4)** — Polymorph+, Polymorphic Tinkers, Polymorphic Extended Crafting, Polymorphic Refined Storage.
+- **2 shaders updated** — Complementary Shaders - Reimagined and Complementary Shaders - Unbound.
+- **49 mods updated** — tech, storage, RFTools, Sophisticated, structure and content mods.
+- **4 mods replaced** — OptiLeaves → Sodium Leaf Culling, Polymorph → Polymorph+, Refined Polymorphism → Polymorphic Refined Storage, Icterine → Cerulean.
+- **Forge 47.4.29** — unchanged, no Forge upgrade this release.
+
+---
+
+## 🔧 Fixed
+
+- No dedicated fixes in this release — improvements land through the refreshed mods and the new performance/recipe-harmony mods.
+
+---
+
+## ➕ Added
+
+### 🚀 Performance & Optimizations
+
+- 🧹 **Log Begone** — a fork of *Shut Up Console* by Bravarly that strips annoying "missing" log spam caused by removed structures, biomes, blocks, or items. By default it removes the Aether log spam.
+- ⚡ **FastChunkGen** — accelerates chunk generation on Forge 1.20.1: faster world loading, remembers visited chunks, and preloads ahead of the player (C2ME-style chunk generation).
+- 🍃 **Sodium Leaf Culling** — a leaf-rendering optimization that culls leaves for better FPS (replaces OptiLeaves).
+- ☁️ **Cerulean** — a fork of Icterine focused on server-side micro-optimizations. It dramatically speeds up inventory/advancement triggering (e.g. `InventoryChangeTrigger` runs ~2.5× faster), reducing server tick cost.
+
+### 🌄 Ambience & Immersion
+
+- 🎧 **Dynamic Surroundings (Expanded)** — a full atmosphere overhaul: dynamic biome-based ambient sounds, enhanced environmental effects (weather and atmosphere), contextual audio events, and expanded ambient variety. It makes every biome feel alive **without altering core gameplay**.
+- 🔧 **Dynamic Surroundings (Expanded) Mixins** — a compatibility patch that fixes sound recognition for tools/weapons from other mods. Instead of relying on hardcoded class inheritance (which misclassifies items like Tinkers' swords), it uses **item tags** via a Mixin injection. Client-side only.
+
+### 🗼 Utility & Content
+
+- 🗼 **Pylons** (by MutantGumdrop) — adds Pylon blocks to the world, such as the **Expulsion Pylon**, with more utility pylons for base management.
+- 🔨 **Pylons Hoe Compat** — a compatibility addon that makes Pylons work correctly with Tinkers' Construct hoes and their variants.
+
+### 🔀 Recipe Harmony (Polymorph+ Family)
+
+- 🔀 **Polymorph+** — a fork/successor of Polymorph that resolves crafting recipe conflicts with a clean in-GUI selector above the crafting grid (replaces Polymorph).
+- ⚒️ **Polymorphic Tinkers** — a Polymorph addon for Tinkers' Construct: casting tables and basins remember the correct metal variant, fixing recipe ambiguity.
+- 🧩 **Polymorphic Extended Crafting** — a Polymorph addon that resolves recipe conflicts for Extended Crafting tables.
+- 📦 **Polymorphic Refined Storage** — a Polymorph addon that resolves recipe conflicts for Refined Storage (replaces Refined Polymorphism).
+
+### Added Mods (12)
+
+- Log Begone
+- FastChunkGen
+- Sodium Leaf Culling
+- Cerulean
+- Pylons
+- Pylons Hoe Compat
+- Dynamic Surroundings (Expanded)
+- Dynamic Surroundings (Expanded) Mixins
+- Polymorph+
+- Polymorphic Tinkers
+- Polymorphic Extended Crafting
+- Polymorphic Refined Storage
+
+---
+
+## 🔄 Changed
+
+### Updated Shaders
+
+| Shader | Status |
+|---|---|
+| Complementary Shaders - Reimagined | 🔄 Updated |
+| Complementary Shaders - Unbound | 🔄 Updated |
+
+### Updated Mods
+
+<details>
+<summary><strong>Click to expand the list (49 mods)</strong></summary>
+
+- [AMT] | Alex's Mobs: Tweaks
+- Applied Flux
+- AzureLib
+- BandwidthOptimizer
+- Botanical Machinery Extra Reforked
+- Collective
+- Colorwheel
+- Cooking for Blockheads
+- Create: Steam 'n' Rails
+- Deimos Lib
+- Despawn Tweaks
+- Entity Culling
+- Euphoria Patches
+- FancyMenu
+- Foolproof
+- Fragmentum 🧩
+- Fusion (Connected Textures)
+- Guard Villagers
+- Hostile Mobs and Girls (HMaG)
+- Immersive Messages API
+- Immersive Tips
+- Integrated API
+- Iron Jetpacks
+- JourneyMap
+- Just Dire Things
+- Mekanism x Vampirism Integration
+- MES - Moog's End Structures
+- MezzConfig
+- MineColonies
+- Mining Speed Tooltips
+- MMV - Moog's Missing Villages
+- Moog's Structure Lib (moogs_structures)
+- MSS - Moog's Soaring Structures
+- MVS - Moog's Voyager Structures
+- Not Enough Animations
+- Redirected
+- RFTools Base
+- RFTools Builder
+- RFTools Utility
+- Rhenium
+- Sodium/Embeddium Options API
+- Sodium/Embeddium Options Mod Compat
+- Sophisticated Backpacks
+- Sophisticated Core
+- Sophisticated Storage
+- Structure Essentials
+- SuperMartijn642's Core Lib
+- TxniLib
+- XNet
+
+</details>
+
+---
+
+## ➖ Removed
+
+### Removed Mods
+- **OptiLeaves** — replaced by the **Sodium Leaf Culling** mod.
+- **Polymorph** — replaced by the **Polymorph+** mod.
+- **Refined Polymorphism** — replaced by the **Polymorphic Refined Storage** mod.
+- **Icterine** — replaced by the **Cerulean** mod.
+
+---
+
+## 📊 Impact Summary
+
+| Category | v4.9.3 (previous) | v4.9.4 (new) | Changes |
+|---|---|---|---|
+| New Mods | 5 | **12** | ➕🔥🔥 |
+| Mods Updated | 41 | **49** | 🔄🔥🔥🔥 |
+| Shaders Updated | 1 | **2** | 🎨 |
+| Mods Removed | 2 | **4** | 🗑️ Replaced |
+| Critical Fixes | 1 | **0** | — |
+| Forge Version | 47.4.29 | **47.4.29** | ✅ Stable |
+| Overall Impact | Environmental Tech Suite & Worldgen Stability | **Performance, Ambience & Recipe Harmony** | Major Content + Performance |
+
+> **Net result:** a broad quality-of-life release — **12 new mods** across performance (Log Begone, FastChunkGen, Sodium Leaf Culling, Cerulean), ambience (Dynamic Surroundings Expanded + Mixins), utility (Pylons + Hoe Compat) and recipe harmony (Polymorph+ family of 4) — plus **2 shader updates**, **49 mod refreshes**, and **4 clean replacements**. Forge stays at **47.4.29**.
+
+---
+
+## ⚠️ Upgrade Notes
+
+### Before Updating
+1. **Backup your world** — always make a safety copy before updating.
+2. **Backup your economy data** — save the `Age of Fate\kubejs\AOFEconomy` (.json files).
+3. **Backup your reputation data** — save the `Age of Fate\kubejs\AOFReputation` (.json files).
+
+### After Updating
+1. **Verify economy** — make sure the `AOFEconomy` values loaded correctly.
+2. **Verify reputation** — make sure the `AOFReputation` values loaded correctly.
+3. **Polymorph → Polymorph+** — recipe selections carry over; if any recipe shows the wrong output, use the new in-GUI selector to pick the correct item.
+4. **OptiLeaves → Sodium Leaf Culling** — leaf rendering is now handled by Sodium Leaf Culling; no player action needed.
+5. **Icterine → Cerulean** — the server-side optimizations now come from Cerulean; no player action needed.
+6. **Dynamic Surroundings (Expanded)** — client-side ambience mod; tune ambient volume in its config if needed.
+7. **Forge version** — remains at **47.4.29**, no change needed on the launcher.
+8. **Verify scripts/configs** — ensure KubeJS scripts and custom configs load correctly on startup.
+
+---
+
+## 🏆 Special Notes
+
+> This update is **recommended** — a broad performance, ambience and recipe-harmony release. It brings **12 new mods** (performance stack, Dynamic Surroundings duo, Pylons + compat, and the 4-mod Polymorph+ family), refreshes **2 shaders** and **49 mods**, and replaces **4 older mods** with modern successors. All of it is available in **All updates**. Economy and reputation backups are required as always.
+
+**Update Priority: 🟠 MEDIUM–HIGH**
+
+- **Performance stack** → faster chunk generation, cleaner logs, better leaf rendering, cheaper server ticks.
+- **Recipe harmony** → the Polymorph+ family ends crafting conflicts across Tinkers', Extended Crafting and Refined Storage.
+- **Ambience** → Dynamic Surroundings (Expanded) makes every biome feel alive.
+- **4 replacements** → OptiLeaves, Polymorph, Refined Polymorphism and Icterine swap to modern successors — clean and semver-safe.
+- **Forge 47.4.29** → unchanged, verify your launcher is on the same build.
+- Economy/reputation backups required as always.
+
+---
+
+## 🔗 Links
+
+- **GitHub:** `github.com/DexxKnight1/Age-of-Fate`
+- **Changelog:** `github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md`
+- **CurseForge:** `legacy.curseforge.com/minecraft/modpacks/age-of-fate/files`
+- **Discord:** `discord.gg/JMqZhxk7gA`
+
+---
+
+*Age of Fate — Master Your Fate.* 🎮🔥
 
 ---
 
