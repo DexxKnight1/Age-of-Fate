@@ -11,7 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ---
 
 Table of Contents
-- [[4.9.4]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v494---20261210) - 2026.12.10 (Latest)
+- [[4.9.5]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v495---20261213) - 2026.12.13 (Latest)
+- [[4.9.4]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v494---20261210) - 2026.12.10
 - [[4.9.3]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v493---20261201) - 2026.12.01
 - [[4.9.2]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v492---20261122) - 2026.11.22
 - [[4.9.1]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v491---20261115) - 2026.11.15
@@ -106,6 +107,178 @@ Table of Contents
 - [[4.0.2]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v402---20250317) - 2025.03.17
 - [[4.0.1]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v401---20250310) - 2025.03.10
 - [[4.0.0]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v400---20250226) - 2025.02.26 (Initial 1.20.1 Release)
+
+---
+
+# 🎮🔥 [AOF-v4.9.5] - 2026.12.13
+
+**Forge version: 47.4.29**
+
+---
+
+## 📌 HIGHLIGHT
+
+**Hotfix & Even More Performance Update** — a focused follow-up headlined by a **critical JEI hotfix** that kills post-join lag spikes and inventory-open crashes, backed by **7 new performance/memory & QoL mods** (Moscovium, Noise Boost, StellarCreateOptimization, Sodium Density Culling, QNM, Easy Building, Mount UI Fix), **21 mod refreshes**, and **1 cleanup**. No shader changes. **Forge stays on 47.4.29**.
+
+---
+
+## ⚡ What's New
+
+- 🛠️ **HOTFIX** — Disabled asynchronous JEI startup (`asyncStart=false`) to fix post-join lag spikes and client crashes when opening inventory/UI right after joining a world.
+- 🧠 **Moscovium** — low-level off-heap memory cleanup for resource packs/reloads.
+- 🌫️ **Noise Boost** — noise-generation optimizations + memory-leak fixes, with benchmarks.
+- 🎨 **StellarCreateOptimization (SCO)** — client- and server-side Create optimizations.
+- 🍃 **Sodium Density Culling** — smart dense-block culling for stable FPS.
+- 🧱 **QNM** — wood-post block-state optimization.
+- 🏗️ **Easy Building** — precise, faster building placement.
+- 🐎 **Mount UI Fix** (ol1v3) — keeps hunger/XP bars visible while mounted.
+- 🔄 **21 mods updated** across libraries, structure, storage and content mods.
+- 🗑️ **1 mod removed** — Sodium Leaf Culling (no longer needed).
+- 🎨 **Shaders:** none updated this release.
+- ⚙️ **Forge 47.4.29** — unchanged.
+
+---
+
+## 🔧 Fixed
+
+- 🛠️ **HOTFIX — JEI async startup disabled:** Set `asyncStart=false` in `jeirewired.properties`. This prevents **severe post-join lag spikes** and **eliminates client crashes** when opening the inventory or interacting with UI elements immediately after entering a world.
+
+---
+
+## ➕ Added
+
+### ⚡ Performance & Memory
+
+- 🧠 **Moscovium** — a lightweight, low-level memory optimization mod that automatically cleans up lingering off-heap memory from resource packs and resource reloads, lowering memory pressure and reducing stutter.
+- 🌫️ **Noise Boost** — deep noise-generation optimizations with benchmark-verified speedups, plus memory-leak fixes targeting `NoiseChunk`, `Climate.RTree` and `PerlinNoise`.
+- 🎨 **StellarCreateOptimization (SCO)** — client-side and server-side optimizations for Create machinery, shipping benchmark tables and broad compatibility across supported mods.
+- 🍃 **Sodium Density Culling** — intelligently culls dense blocks to cut stutter and stabilize frame rates (BEFORE/AFTER gains).
+- 🧱 **QNM** — optimizes block states for wood post blocks, trimming redundant state overhead.
+
+### 🛠️ Quality of Life
+
+- 🏗️ **Easy Building** — a building helper that makes block placement faster and more precise.
+- 🐎 **Mount UI Fix** (by ol1v3) — keeps your hunger and experience bars visible while mounted, so your HUD stays complete on horseback.
+
+### Added Mods (7)
+
+- Moscovium
+- QNM
+- Noise Boost
+- StellarCreateOptimization
+- Easy Building
+- Mount UI Fix
+- Sodium Density Culling
+
+---
+
+## 🔄 Changed
+
+### Updated Shaders
+
+| Shader | Status |
+|---|---|
+| — | None this release |
+
+### Updated Mods
+
+<details>
+<summary><strong>Click to expand the list (21 mods)</strong></summary>
+
+- [AMT] | Alex's Mobs: Tweaks
+- AmbientSounds 6
+- Cloth Config API
+- Collective
+- Euphoria Patches
+- Eyes of Ice and Fire
+- FancyMenu
+- Fast Async World Save
+- Fast IP Ping
+- FastChunkGen
+- FTB Chunks
+- MezzConfig
+- MNS - Moog's Nether Structures
+- Moog's Structure Lib (moogs_structures)
+- PackForge - Optimized Resource Pack Loading Time
+- Polymorph+
+- SHATTERPOINT!
+- Simply Swords Tweaks
+- S-Lib
+- Sophisticated Backpacks
+- Sophisticated Storage
+
+</details>
+
+---
+
+## ➖ Removed
+
+### Removed Mods
+- 🍃 **Sodium Leaf Culling** — no longer needed.
+
+---
+
+## 📊 Impact Summary
+
+| Category | v4.9.4 (previous) | v4.9.5 (new) | Changes |
+|---|---|---|---|
+| New Mods | 12 | **7** | ➕🔥🔥 |
+| Mods Updated | 49 | **21** | 🔄🔥🔥 |
+| Shaders Updated | 2 | **0** | — |
+| Mods Removed | 4 | **1** | 🗑️ Cleanup |
+| Critical Fixes | 0 | **1** | 🛠️ 1 |
+| Forge Version | 47.4.29 | **47.4.29** | ✅ Stable |
+| Overall Impact | Performance, Ambience & Recipe Harmony | **Hotfix & Even More Performance** | Perf + Stability |
+
+> **Net result:** a critical JEI hotfix removes post-join lag spikes and inventory crashes, while **7 new performance/memory & QoL mods** and **21 refreshes** push smoothness further. **1 cleanup** retires Sodium Leaf Culling. Forge stays at **47.4.29**.
+
+---
+
+## ⚠️ Upgrade Notes
+
+### Before Updating
+1. **Backup your world** — always make a safety copy before updating.
+2. **Backup your economy data** — save the `Age of Fate\kubejs\AOFEconomy` (.json files).
+3. **Backup your reputation data** — save the `Age of Fate\kubejs\AOFReputation` (.json files).
+
+> **⚠️ CRITICAL:** All updates require economy and reputation backups — these files are not preserved automatically!
+
+### After Updating
+1. **Verify economy** — make sure the `AOFEconomy` values loaded correctly.
+2. **Verify reputation** — make sure the `AOFReputation` values loaded correctly.
+3. **JEI hotfix** — async startup is now disabled intentionally; this prevents the post-join lag/crash, no action needed.
+4. **Sodium Leaf Culling removed** — no longer needed; leaf rendering is handled by the existing stack.
+5. **Moscovium & Noise Boost** — subtle memory/noise optimizations; no config required.
+6. **Forge version** — remains at **47.4.29**, no launcher change needed.
+7. **Verify scripts/configs** — ensure KubeJS scripts and custom configs load correctly on startup.
+
+---
+
+## 🏆 Special Notes
+
+> This update is **recommended** — it ships a **critical JEI hotfix** plus **7 new performance/memory and QoL mods** (Moscovium, Noise Boost, StellarCreateOptimization, Sodium Density Culling, QNM, Easy Building, Mount UI Fix), refreshes **21 mods**, and retires **1 no-longer-needed mod**. All of it is available in **All updates**. Economy and reputation backups are required as always.
+
+**Update Priority: 🟠 MEDIUM–HIGH**
+
+- **HOTFIX** → no more post-join lag spikes or inventory-open crashes.
+- **Memory & noise** → Moscovium and Noise Boost cut memory pressure and stutter.
+- **Create perf** → Solely StellarCreateOptimization speeds up Create machinery.
+- **Density culling** → steadier FPS in dense scenes.
+- **Cleanup** → Sodium Leaf Culling retired.
+- Economy/reputation backups required as always.
+
+---
+
+## 🔗 Links
+
+- 💬 **Discord:** [Join Our Community](https://discord.gg/JMqZhxk7gA)
+- 🐙 **GitHub:** [Source Code & Repository](https://github.com/DexxKnight1/Age-of-Fate)
+- 🐛 **Issue Tracker:** [Report Bugs & Suggestions](https://github.com/DexxKnight1/Age-of-Fate/issues)
+- 📜 **Full Changelog:** [Complete History](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md)
+
+---
+
+*Age of Fate — Master Your Fate.* 🎮🔥
 
 ---
 
@@ -314,10 +487,10 @@ Table of Contents
 
 ## 🔗 Links
 
-- **GitHub:** `github.com/DexxKnight1/Age-of-Fate`
-- **Changelog:** `github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md`
-- **CurseForge:** `legacy.curseforge.com/minecraft/modpacks/age-of-fate/files`
-- **Discord:** `discord.gg/JMqZhxk7gA`
+- 💬 **Discord:** [Join Our Community](https://discord.gg/JMqZhxk7gA)
+- 🐙 **GitHub:** [Source Code & Repository](https://github.com/DexxKnight1/Age-of-Fate)
+- 🐛 **Issue Tracker:** [Report Bugs & Suggestions](https://github.com/DexxKnight1/Age-of-Fate/issues)
+- 📜 **Full Changelog:** [Complete History](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md)
 
 ---
 
