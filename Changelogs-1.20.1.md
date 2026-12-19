@@ -11,7 +11,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ---
 
 Table of Contents
-- [[4.9.5]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v495---20261213) - 2026.12.13 (Latest)
+- [[4.9.6]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v496---20261219) - 2026.12.19 (Latest)
+- [[4.9.5]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v495---20261213) - 2026.12.13
 - [[4.9.4]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v494---20261210) - 2026.12.10
 - [[4.9.3]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v493---20261201) - 2026.12.01
 - [[4.9.2]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v492---20261122) - 2026.11.22
@@ -107,6 +108,193 @@ Table of Contents
 - [[4.0.2]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v402---20250317) - 2025.03.17
 - [[4.0.1]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v401---20250310) - 2025.03.10
 - [[4.0.0]](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md#-aof-v400---20250226) - 2025.02.26 (Initial 1.20.1 Release)
+
+---
+
+# 🎮🔥 [AOF-v4.9.6] - 2026.12.19
+
+**Forge version: 47.4.32**
+
+---
+
+## 📌 HIGHLIGHT
+
+**JEI Performance & Search Overhaul Update** — a JEI-focused release (dedicated to Sveti Nikola 🎉). Swaps JEI Rewired for **JEIOptimizer** (multithreaded JEI index build), adds **Collapsible Groups (JEI/EMI)** with **1,424 custom JSON groups across 96 categories**, and cuts the JEI item list from **438 → 118 pages (−73%, ~3.7× fewer)**. **42 mods** updated, **2 removed**, and **Forge bumps to 47.4.32**.
+
+---
+
+## ⚡ What's New
+
+- 🧵 **JEIOptimizer** — parallel JEI search-index build: **−94%** building ingredient filter (15× faster), **−45%** Starting JEI total, **−42%** total connect time (−17 s).
+- 🗂️ **Collapsible Groups (JEI/EMI)** — **1,424 custom JSON groups across 96 categories**; JEI item list **438 → 118 pages (−73%)**.
+- 🔄 **42 mods updated** — broad freshness pass across libraries, storage, content mods and JEI itself.
+- 🗑️ **2 mods removed** — JEI Rewired (replaced by JEIOptimizer), Put A Plug In it! (PAPI) (redundant/conflict-prone).
+- 🎨 **Shaders:** none updated this release.
+- ⚙️ **Forge 47.4.32** — upgraded.
+- 🛠️ **Fixed:** none this release.
+
+---
+
+## 🔧 Fixed
+
+- None in this release — a JEI performance & search release.
+
+---
+
+## ➕ Added
+
+### 🧵 JEI Performance & Search
+
+**JEIOptimizer** — replaces JEI Rewired. It retains fast, multithreaded JEI loading while ensuring full compatibility with current JEI builds. When you connect to a server, JEI normally rebuilds its entire item search index on the main thread; JEIOptimizer builds it across worker threads instead (each search prefix owns an independent structure, so they build in parallel — no contention, no races). The tooltip prefix is deliberately kept on the main thread for safety. *Client-only — no server install needed.*
+
+**Real-world measurements** (250+ mod pack, Ryzen 5600X · 10 worker threads · NVMe · 8 GB RAM · remote server):
+
+| Phase | Vanilla JEI | + JEIOptimizer | Reduction |
+|---|---|---|---|
+| Building ingredient filter | 12.00 s | 0.79 s | **−94% (15× faster)** |
+| Starting JEI total | 25.84 s | 14.17 s | **−45%** |
+| Total connect time | ~40 s | ~23 s | **−42% (−17 s)** |
+
+**Collapsible Groups (JEI/EMI)** — collapses JEI's item list into tidy groups. **1,424 custom JSON groups across 96 categories** were created, drastically reducing the JEI item list from **438 pages down to 118 pages (−73%, ~3.7× fewer)** for a much cleaner, faster, and less cluttered browsing experience.
+
+### Added Mods (2)
+
+- JEIOptimizer
+- Collapsible Groups (JEI/EMI)
+
+---
+
+## 🔄 Changed
+
+### Updated Shaders
+
+| Shader | Status |
+|---|---|
+| — | None this release |
+
+### Updated Mods
+
+<details>
+<summary><strong>Click to expand the list (42 mods)</strong></summary>
+
+- [AMT] | Alex's Mobs: Tweaks
+- [QAPI] | Quantified API
+- Anvil Restoration
+- AsyncParticles
+- AzureLib
+- Collective
+- CreativeCore
+- Entangled
+- EverFurnace
+- Fancy Toasts | Better Advancements
+- FastChunkGen
+- Fixed Anvil Repair Cost
+- Fusion (Connected Textures)
+- Guard Villagers
+- GTBC's SpellLib/API
+- Healing Campfire
+- Iglee's Library
+- ImmediatelyFast
+- Immersive Messages API
+- Iron's Lib
+- Iron's Spells 'n Spellbooks
+- Item Collectors
+- Jade 🔍
+- Just Enough Items (JEI)
+- MezzConfig
+- MineColonies
+- Mining Speed Tooltips
+- ModernFix
+- Noise Boost
+- Primitive Start
+- Redirected
+- S-Lib
+- SHATTERPOINT!
+- Simple Magnets
+- Solix
+- Sophisticated Core
+- Sophisticated Storage
+- SuperMartijn642's Core Lib
+- Trash Cans
+- Treasure2
+- TxniLib
+- Weaker Spiderwebs
+
+</details>
+
+---
+
+## ➖ Removed
+
+### Removed Mods (2)
+
+- 🧵 **[JEIR] | JEI Rewired** — replaced with **JEIOptimizer**. JEI Rewired is tied to older JEI versions and is no longer updated frequently enough to keep up with weekly JEI releases. Switching to JEIOptimizer allows us to stay on the latest JEI builds, unlock newer performance improvements in Collapsible Groups, and keep fast synchronous JEI loading on world join.
+- 🔌 **Put A Plug In it! (PAPI)** — newer versions introduced Mixin conflicts with updated mods, while its memory optimization patches overlap with AllTheLeaks, FerriteCore, ModernFix, and AllTheLeaks (Memory Leak Fix) already included in the pack. Removing it improved stability and cut world-shutdown / exit-to-menu times down to **under 5 seconds**.
+
+---
+
+## 📊 Impact Summary
+
+| Category | v4.9.5 (previous) | v4.9.6 (new) | Changes |
+|---|---|---|---|
+| New Mods | 7 | **2** | ➕🔥 |
+| Mods Updated | 21 | **42** | 🔄🔥🔥🔥 |
+| Shaders Updated | 0 | **0** | — |
+| Mods Removed | 1 | **2** | 🗑️ Replaced |
+| Critical Fixes | 1 | **0** | — |
+| Forge Version | 47.4.29 | **47.4.32** | ⚡ Upgraded |
+| Overall Impact | Hotfix & Even More Performance | **JEI Performance & Search Overhaul** | Speed + Cleanup |
+
+> **Net result:** JEI is now fast and tidy — **JEIOptimizer** builds the search index in parallel (up to **−94%** on filter build, **−42%** on connect time) and **Collapsible Groups** slashes the item list from **438 → 118 pages (−73%)**. **42 mods refreshed**, 2 retired, **Forge bumped to 47.4.32**.
+
+---
+
+## ⚠️ Upgrade Notes
+
+### Before Updating
+1. **Backup your world** — always make a safety copy before updating.
+2. **Backup your economy data** — save the `Age of Fate\kubejs\AOFEconomy` (.json files).
+3. **Backup your reputation data** — save the `Age of Fate\kubejs\AOFReputation` (.json files).
+
+> **⚠️ CRITICAL:** All updates require economy and reputation backups — these files are not preserved automatically!
+
+### After Updating
+1. **Update Forge** to **47.4.32** in your launcher/profile.
+2. **Verify economy** — make sure the `AOFEconomy` values loaded correctly.
+3. **Verify reputation** — make sure the `AOFReputation` values loaded correctly.
+4. **JEI Rewired → JEIOptimizer** — direct replacement, client-only, no config needed.
+5. **PAPI removed** — memory patches overlap with AllTheLeaks / FerriteCore / ModernFix; stability improved, shutdown now < 5 s.
+6. **Collapsible Groups** — 1,424 groups pre-wired into 96 categories; JEI list drops from 438 → 118 pages automatically.
+7. **Optional extra:** in `config/jei/jei-client.ini` set `tooltipSearchMode = DISABLED` for a few more seconds off JEI startup (use `REQUIRE_PREFIX` if you still want tooltip search).
+8. **Verify scripts/configs** — ensure KubeJS scripts and custom configs load correctly on startup.
+
+---
+
+## 🏆 Special Notes
+
+> This update is **recommended** — it delivers a major JEI performance & search overhaul: **JEIOptimizer** (parallel index build: −94% filter build, −45% JEI startup, −42% connect time), **Collapsible Groups** (438 → 118 pages, −73%), **42 mod updates**, 2 retirements, and **Forge 47.4.32**. All of it is available in **All updates**. Economy and reputation backups are required as always. 💜 Dedicated to **Sveti Nikola** — srećna Slava!
+
+**Update Priority: 🟠 MEDIUM–HIGH**
+
+- **JEIOptimizer** → multithreaded JEI index: −94% filter build, −45% JEI startup, −42% connect time.
+- **Collapsible Groups** → 438 → 118 pages (−73%), 1,424 groups / 96 categories.
+- **42 mods updated** → broad freshness pass.
+- **2 removed** → JEI Rewired (replaced), PAPI (redundant + conflict-prone).
+- **Forge 47.4.32** → launcher update required.
+- Economy/reputation backups required as always.
+
+---
+
+## 🔗 Links
+
+- 💬 **Discord:** [Join Our Community](https://discord.gg/JMqZhxk7gA)
+- 🐙 **GitHub:** [Source Code & Repository](https://github.com/DexxKnight1/Age-of-Fate)
+- 🐛 **Issue Tracker:** [Report Bugs & Suggestions](https://github.com/DexxKnight1/Age-of-Fate/issues)
+- 📜 **Full Changelog:** [Complete History](https://github.com/DexxKnight1/Age-of-Fate/blob/main/Changelogs-1.20.1.md)
+
+---
+
+*Age of Fate — Master Your Fate.* 🎮🔥
 
 ---
 
